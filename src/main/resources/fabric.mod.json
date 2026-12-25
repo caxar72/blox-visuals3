@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "blocksvisuals",
+  "version": "${version}",
+  "name": "Blocks Visuals",
+  "description": "A modern client-side visual settings menu.",
+  "authors": ["Blocks Visuals Team"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["ru.blocksvisuals.BlocksVisualsClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
