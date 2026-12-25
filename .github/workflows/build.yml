@@ -27,7 +27,7 @@ jobs:
           gradle-version: "9.2.0"
 
       - name: Build mod
-        run: gradle build
+        run: gradle build --stacktrace
 
       - name: Upload JAR
         uses: actions/upload-artifact@v4
